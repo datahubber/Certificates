@@ -1,6 +1,6 @@
 # Certificates
 
-Kaggle certificates for 14 competition medals (1 gold, 3 silver, 10 bronze). Certificates for two newer silvers, ARC Prize 2026 ARC-AGI-2 (167 / 3,543) and Google Gemma 4 Developer Agent (63 / 7,142), will be added once Kaggle issues them. Online course certificates are listed at the end.
+Kaggle certificates for 15 competition medals (1 gold, 4 silver, 10 bronze). The certificate for the newest silver, Google Gemma 4 Developer Agent (63 / 7,142), will be added once Kaggle issues it. Online course certificates are listed at the end.
 
 ## Kaggle competition medals
 
@@ -9,6 +9,7 @@ Kaggle profile: [mianwang1024](https://www.kaggle.com/mianwang1024). Rank and te
 | Domain | Competition | Medal | Rank / teams | Top % | Entry | Year | Certificate |
 |---|---|---|--:|--:|---|--:|---|
 | LLM & NLP | [WSDM Cup - Multilingual Chatbot Arena](https://www.kaggle.com/competitions/wsdm-cup-multilingual-chatbot-arena) | Gold | 5 / 950 | 0.5% | Team | 2025 | [png](kaggle/wsdm-cup-multilingual-chatbot-arena.png) |
+|  | [ARC Prize 2026 - ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) | Silver | 167 / 3,543 | 4.7% | Team | 2026 | [png](kaggle/arc-prize-2026-arc-agi-2.png) |
 |  | [Deep Past Challenge - Translate Akkadian to English](https://www.kaggle.com/competitions/deep-past-initiative-machine-translation) | Bronze | 252 / 2,674 | 9.4% | Solo | 2026 | [png](kaggle/deep-past-challenge-translate-akkadian-to-english.png) |
 | Agents | [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) | Bronze | 765 / 10,148 | 7.5% | Solo | 2026 | [png](kaggle/kaggriculture.png) |
 | Vision & 3D imaging | [ISIC 2024 - Skin Cancer Detection with 3D-TBP](https://www.kaggle.com/competitions/isic-2024-challenge) | Silver | 99 / 2,739 | 3.6% | Solo | 2024 | [png](kaggle/isic-2024-skin-cancer-detection-with-3d-tbp.png) |
@@ -23,11 +24,11 @@ Kaggle profile: [mianwang1024](https://www.kaggle.com/mianwang1024). Rank and te
 |  | [Hull Tactical - Market Prediction](https://www.kaggle.com/competitions/hull-tactical-market-prediction) | Bronze | 366 / 3,677 | 10.0% | Solo | 2026 | [png](kaggle/hull-tactical-market-prediction.png) |
 | Tabular | [CIBMTR - Equity in post-HCT Survival Predictions](https://www.kaggle.com/competitions/equity-post-HCT-survival-predictions) | Bronze | 322 / 3,325 | 9.7% | Solo | 2025 | [png](kaggle/cibmtr-equity-in-post-hct-survival-predictions.png) |
 
-- **Entry** is the Kaggle team type: 8 solo, 6 team. Code for Hull Tactical and my part of the WSDM Cup solution is public: [hull-tactical-market-timing](https://github.com/datahubber/hull-tactical-market-timing), [wsdm-cup-5th-place-llm-judge](https://github.com/datahubber/wsdm-cup-5th-place-llm-judge).
+- **Entry** is the Kaggle team type: 8 solo, 7 team. Code for Hull Tactical and my part of the WSDM Cup solution is public: [hull-tactical-market-timing](https://github.com/datahubber/hull-tactical-market-timing), [wsdm-cup-5th-place-llm-judge](https://github.com/datahubber/wsdm-cup-5th-place-llm-judge).
 - **Top %** is rank divided by teams, rounded to one decimal.
 - **Year** is the award year printed on the certificate.
 
-Certificates are snapshots from the award date. For 6 of the 14, the rank or team count printed on the certificate differs from the live profile. The table above uses the profile figures.
+Certificates are snapshots from the award date. For 6 of the 15, the rank or team count printed on the certificate differs from the live profile. The table above uses the profile figures.
 
 | Competition | On the certificate | On the profile |
 |---|--:|--:|
